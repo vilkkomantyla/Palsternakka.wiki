@@ -1,1 +1,0 @@
-26.1. Aino: 1h worked on the code for reading documents from the file, didn't get very far there. 
