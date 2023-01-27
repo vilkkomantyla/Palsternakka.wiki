@@ -5,3 +5,5 @@ Mitenkäs tätä muokataan?
 26.1. Aino: 1h worked on the code for reading documents from the file, didn't get very far there. 
 
 26.1. Ville-Veikko: 30mins, worked on the chunk which reads the documents from the Wikipedia file. Managed to index the articles using the split() method. Tried to perform some queries on the file, worked fine. Modified a little what the program prints. Next task is probably to get the program not to crash when some unidentified word is searched.
+
+26.1. Silva: 5h, worked on unknown words in the query, as well as the words "and, or, not", studied git merge conflicts
