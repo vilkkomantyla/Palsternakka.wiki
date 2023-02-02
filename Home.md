@@ -9,3 +9,5 @@ Mitenkäs tätä muokataan?
 26.1. Silva: 5h, worked on unknown words in the query, as well as the words "and, or, not", studied git merge conflicts
 
 31.1. Ville-Veikko: 1h, worked on the new tf-idf search engine. Managed to get it functional. Created a new issue for the cosine similarity implementation.
+
+2.2. Aino: 1h, looked into stemming, tried to get a start on the stemming function. 
