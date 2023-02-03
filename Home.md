@@ -10,4 +10,6 @@ Mitenkäs tätä muokataan?
 
 31.1. Ville-Veikko: 1h, worked on the new tf-idf search engine. Managed to get it functional. Created a new issue for the cosine similarity implementation.
 
-2.2. Aino: 1h, looked into stemming, tried to get a start on the stemming function. 
+2.2. Aino: 1h, looked into stemming, tried to get a start on the stemming function.
+
+3.2. Ville-Veikko: 1h30min, managed to implement stemming into queries and documents.
