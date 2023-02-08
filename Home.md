@@ -23,3 +23,5 @@ Mitenkäs tätä muokataan?
 6.2. Silva: 4h, studied stemming function in our programme, tried to make optional stemming work better with no success, got too tired :(
 
 8.2. Ville-Veikko: 30min Studied our code for a bit, then modified the outputs to look nicer.
+
+8.2. Silva: 1.5h, made x AND NOT y queries work
