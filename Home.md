@@ -25,3 +25,7 @@ Mitenkäs tätä muokataan?
 8.2. Ville-Veikko: 30min Studied our code for a bit, then modified the outputs to look nicer.
 
 8.2. Silva: 1.5h, made x AND NOT y queries work
+
+10.2. Aino:  2 h, studied our code, learned to use a debugger with Raúl.
+
+13.2. Aino: 2 h, Modified the printing of the results in ranking approach, so that the query hit in the document is visible to the user. Cleaned up the printing of the matching approach as well a bit, but wasn't able to figure out how to print hits of AND,OR,NOT queries.
