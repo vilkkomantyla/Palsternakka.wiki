@@ -26,6 +26,10 @@
 
 8.2. Silva: 1.5h, made x AND NOT y queries work
 
+9.2. Silva: 4h, studied flask
+
 10.2. Aino:  2 h, studied our code, learned to use a debugger with Raúl.
+
+11.2. Silva: 2h, made user interface work with flask
 
 13.2. Aino: 2 h, Modified the printing of the results in ranking approach, so that the query hit in the document is visible to the user. Cleaned up the printing of the matching approach as well a bit, but wasn't able to figure out how to print hits of AND,OR,NOT queries.
