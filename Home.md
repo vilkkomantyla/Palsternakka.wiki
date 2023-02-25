@@ -33,3 +33,5 @@
 11.2. Silva: 2h, made user interface work with flask
 
 13.2. Aino: 2 h, Modified the printing of the results in ranking approach, so that the query hit in the document is visible to the user. Cleaned up the printing of the matching approach as well a bit, but wasn't able to figure out how to print hits of AND,OR,NOT queries.
+
+24.2. Ville-Veikko: 2h, Planned the project in a group session. Created a program that mines the data from the HTML files of the movies and stores it in a module that can be used in the flask engine.
