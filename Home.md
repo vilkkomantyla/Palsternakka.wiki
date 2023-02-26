@@ -34,6 +34,14 @@
 
 13.2. Aino: 2 h, Modified the printing of the results in ranking approach, so that the query hit in the document is visible to the user. Cleaned up the printing of the matching approach as well a bit, but wasn't able to figure out how to print hits of AND,OR,NOT queries.
 
+18.2. Silva 2h, studied beautifulsoup with tutorials and tried it with pokemon database
+
+20.2. Silva: 4h, created bar chart with matplotlib and probably did something else too :)
+
+24.2. Silva: 3h, Did some text mining from imdb HTML
+
 24.2. Ville-Veikko: 2h, Planned the project in a group session. Created a program that mines the data from the HTML files of the movies and stores it in a module that can be used in the flask engine.
 
 25.2. Ville-Veikko: 1h, 30min, Adapted Aino's user interface functions into a user interface program. Modified the functions to work a bit smoother and the outputs to look clearer. Renamed the documents more suitably.
+
+26.2. Silva: 3.5h, made flask ui work with search functions and imdb data
