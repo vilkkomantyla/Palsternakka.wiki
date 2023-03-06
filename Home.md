@@ -45,3 +45,5 @@
 25.2. Ville-Veikko: 1h, 30min, Adapted Aino's user interface functions into a user interface program. Modified the functions to work a bit smoother and the outputs to look clearer. Renamed the documents more suitably.
 
 26.2. Silva: 3.5h, made flask ui work with search functions and imdb data
+
+6.3. Aino: 3h, worked on writing the README.md and looked into plotting for our engine output.
