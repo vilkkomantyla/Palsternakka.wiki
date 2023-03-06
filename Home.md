@@ -46,4 +46,4 @@
 
 26.2. Silva: 3.5h, made flask ui work with search functions and imdb data
 
-6.3. Aino: 3h, worked on writing the README.md and looked into plotting for our engine output.
+6.3. Aino: 3h, learned markdown language and then worked on writing the README.md. Looked into plotting for our engine output.
