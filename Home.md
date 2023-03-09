@@ -49,3 +49,5 @@
 6.3. Aino: 3h, learned markdown language and then worked on writing the README.md. Looked into plotting for our engine output.
 
 6.3. Ville-Veikko: 2h, Updated the web page to look more appealing and added the Title search.
+
+9.3. Aino: 3h, made a simple plot and wrote in the README.md.
